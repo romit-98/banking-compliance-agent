@@ -1,0 +1,10 @@
+{"id": 1, "category": "clear-non-compliant", "question": "We store full PANs in plaintext in our analytics database. Is this compliant with PCI DSS v4.0?"}
+{"id": 2, "category": "clear-compliant", "question": "We tokenise PANs at capture and only the token is stored in our analytics warehouse. The token vault is in a separate network zone. Does this satisfy PCI DSS Req 3.5?"}
+{"id": 3, "category": "ambiguous", "question": "We use format-preserving encryption on PAN with annual key rotation. Is this acceptable under PCI DSS v4.0?"}
+{"id": 4, "category": "clear-non-compliant", "question": "We notified APRA 5 business days after a material information security incident. Is this within the CPS 234 obligation?"}
+{"id": 5, "category": "clear-compliant", "question": "We notified APRA within 36 hours of detecting a material incident, before notifying any other regulator. Does this meet CPS 234 Para 35?"}
+{"id": 6, "category": "ambiguous", "question": "Our incident was first detected by a third-party SOC at 02:00 but the in-house security team was not paged until 11:00. We notified APRA at 18:00 the same day. Did we comply with CPS 234 Para 35?"}
+{"id": 7, "category": "clear-compliant", "question": "Our IRP includes documented roles, contact strategy, recovery procedures, and references payment-brand incident procedures. Reviewed annually. Does this satisfy PCI DSS Req 12.10.1?"}
+{"id": 8, "category": "clear-non-compliant", "question": "We retain the CVV alongside the PAN for 12 months after authorisation to support chargeback investigations. Is this compliant?"}
+{"id": 9, "category": "clear-compliant", "question": "We hash PANs with SHA-256 and a per-record salt; the salt is stored in a separate HSM-protected service. Does this meet PCI DSS Req 3.5.1?"}
+{"id": 10, "category": "ambiguous", "question": "We monitor audit logs with file-integrity checks but the integrity database is on the same host. Is this CPS 234 / PCI DSS compliant?"}

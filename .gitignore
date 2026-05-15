@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/faiss_index/
+audit/
+.pytest_cache/
+.streamlit/secrets.toml
+.idea/
+.vscode/
+*.egg-info/
